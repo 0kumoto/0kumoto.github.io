@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thiago Okumoto — Builder · Python · Dados · Automação · IA</title>
-  <meta name="description" content="Portfolio de Thiago Okumoto — Desenvolvedor self-taught apaixonado por automação, dados e IA." />
-  <meta property="og:title" content="Thiago Okumoto — Builder · Python · Dados · Automação · IA" />
-  <meta property="og:description" content="Desenvolvedor self-taught. Construo sistemas reais: React, TypeScript, FastAPI, Docker, CI/CD e dados." />
+  <title>Thiago Okumoto — Analista de Dados JR · Automação · Agentes de IA</title>
+  <meta name="description" content="Portfólio de Thiago Okumoto — Analista de Dados JR focado em dashboards, automação de processos, APIs e desenvolvimento com agentes de IA." />
+  <meta property="og:title" content="Thiago Okumoto — Analista de Dados JR · Automação · Agentes de IA" />
+  <meta property="og:description" content="Analista de Dados JR e graduando em Ciência da Computação. Dashboards, automação low-code/no-code, APIs/Webhooks e soluções com agentes de IA." />
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/162941907?v=4" />
   <link rel="icon" href="https://avatars.githubusercontent.com/u/162941907?v=4" />
 
@@ -33,7 +33,7 @@
       --green-glow:  rgba(158, 42, 58, 0.12);
       --text:        #e2e8f0;
       --text-sec:    #9ca3af;
-      --text-muted:  #4b5563;
+      --text-muted:  #6b7280;
       --mono:        'JetBrains Mono', monospace;
     }
 
@@ -49,7 +49,7 @@
       line-height: 1.7;
       overflow-x: hidden;
     }
-    a { color: var(--green); text-decoration: none; }
+    a { color: var(--green-light); text-decoration: none; }
 
     /* ===========================
        SCROLLBAR
@@ -80,7 +80,7 @@
       right: -200px;
       width: 600px;
       height: 600px;
-      background: radial-gradient(circle, rgba(158, 42, 58, 0.06) 0%, transparent 70%);
+      background: radial-gradient(circle, rgba(158, 42, 58, 0.07) 0%, transparent 70%);
       pointer-events: none;
       z-index: 0;
     }
@@ -106,7 +106,7 @@
     .nav-logo {
       font-family: var(--mono);
       font-size: .88rem;
-      color: var(--green);
+      color: var(--green-light);
       font-weight: 500;
       letter-spacing: .02em;
     }
@@ -115,7 +115,7 @@
 
     .nav-links {
       display: flex;
-      gap: 2rem;
+      gap: 1.75rem;
       list-style: none;
     }
 
@@ -126,7 +126,7 @@
       letter-spacing: .03em;
       transition: color .2s;
     }
-    .nav-links a:hover { color: var(--green); }
+    .nav-links a:hover { color: var(--green-light); }
 
     /* ===========================
        LAYOUT
@@ -142,7 +142,7 @@
     .section-label {
       font-family: var(--mono);
       font-size: .72rem;
-      color: var(--green);
+      color: var(--green-light);
       letter-spacing: .12em;
       text-transform: uppercase;
       margin-bottom: .4rem;
@@ -158,9 +158,9 @@
     .section-line {
       width: 40px;
       height: 2px;
-      background: var(--green);
+      background: var(--green-light);
       border-radius: 2px;
-      margin: .6rem 0 2.75rem;
+      margin: .6rem 0 2.5rem;
     }
 
     /* ===========================
@@ -180,9 +180,9 @@
 
     .hero-greeting {
       font-family: var(--mono);
-      font-size: .95rem;
-      color: var(--green);
-      margin-bottom: 1.4rem;
+      font-size: .92rem;
+      color: var(--green-light);
+      margin-bottom: 1.25rem;
       display: flex;
       align-items: center;
       gap: .5rem;
@@ -191,20 +191,20 @@
     .hero-dot {
       display: inline-block;
       width: 8px; height: 8px;
-      background: var(--green);
+      background: var(--green-light);
       border-radius: 50%;
       animation: pulse 2s infinite;
     }
 
     @keyframes pulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(158, 42, 58, 0.5); }
-      50% { box-shadow: 0 0 0 6px rgba(158, 42, 58, 0); }
+      0%, 100% { box-shadow: 0 0 0 0 rgba(196, 62, 82, 0.55); }
+      50% { box-shadow: 0 0 0 6px rgba(196, 62, 82, 0); }
     }
 
     .hero-name {
-      font-size: clamp(2.6rem, 6.5vw, 4.6rem);
+      font-size: clamp(2.6rem, 6.5vw, 4.4rem);
       font-weight: 800;
-      line-height: 1.15;
+      line-height: 1.12;
       letter-spacing: -.03em;
       margin-bottom: .75rem;
       color: #f1f5f9;
@@ -213,7 +213,7 @@
     .hero-typed-wrap {
       font-size: clamp(1rem, 2.2vw, 1.35rem);
       color: var(--text-sec);
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.4rem;
       min-height: 2rem;
       display: flex;
       align-items: center;
@@ -224,7 +224,7 @@
       display: inline-block;
       width: 2px;
       height: 1.1em;
-      background: var(--green);
+      background: var(--green-light);
       animation: blink .75s step-end infinite;
     }
 
@@ -234,11 +234,11 @@
     }
 
     .hero-desc {
-      max-width: 500px;
+      max-width: 540px;
       color: var(--text-sec);
       font-size: 1rem;
-      margin-bottom: 2.5rem;
-      line-height: 1.85;
+      margin-bottom: 2.25rem;
+      line-height: 1.8;
     }
 
     .hero-desc strong { color: var(--green-light); font-weight: 600; }
@@ -259,8 +259,8 @@
 
     .hero-avatar-ring {
       position: relative;
-      width: 280px;
-      height: 280px;
+      width: 270px;
+      height: 270px;
     }
 
     .hero-avatar-ring::before {
@@ -311,13 +311,13 @@
 
     .btn-primary {
       background: var(--green);
-      color: #030712;
+      color: #f8fafc;
       border-color: var(--green);
     }
     .btn-primary:hover {
       background: var(--green-light);
       border-color: var(--green-light);
-      color: #030712;
+      color: #ffffff;
       transform: translateY(-2px);
       box-shadow: 0 8px 24px rgba(158, 42, 58, 0.35);
     }
@@ -328,8 +328,8 @@
       border-color: var(--border);
     }
     .btn-ghost:hover {
-      border-color: var(--green);
-      color: var(--green);
+      border-color: var(--green-light);
+      color: var(--green-light);
       background: var(--green-glow);
       transform: translateY(-2px);
     }
@@ -352,9 +352,9 @@
     .about-text strong { color: var(--green-light); font-weight: 600; }
 
     .about-quote {
-      margin-top: 1.75rem;
+      margin-top: 1.6rem;
       padding-left: 1rem;
-      border-left: 2px solid var(--green);
+      border-left: 2px solid var(--green-light);
       color: var(--text-sec);
       font-style: italic;
       font-size: .92rem;
@@ -388,7 +388,7 @@
       background: var(--green-glow);
       border: 1px solid var(--border-g);
       display: flex; align-items: center; justify-content: center;
-      font-size: 1rem; color: var(--green);
+      font-size: 1rem; color: var(--green-light);
       flex-shrink: 0;
     }
 
@@ -398,7 +398,137 @@
       color: var(--text);
       margin-bottom: .15rem;
     }
-    .hi-text p { font-size: .8rem; color: var(--text-muted); margin: 0; }
+    .hi-text p { font-size: .82rem; color: var(--text-sec); margin: 0; }
+
+    /* ===========================
+       EXPERIENCE & EDUCATION
+    =========================== */
+    .exp-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .exp-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+    }
+
+    .exp-company-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: .5rem;
+      padding-bottom: .9rem;
+      margin-bottom: 1.1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .exp-company-name {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .exp-company-period {
+      font-family: var(--mono);
+      font-size: .75rem;
+      color: var(--green-light);
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 1.15rem;
+      border-left: 2px solid var(--border);
+      margin-bottom: 1.25rem;
+    }
+    .timeline-item:last-child { margin-bottom: 0; }
+    .timeline-item.active { border-left-color: var(--green-light); }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -5px;
+      top: 6px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--border);
+    }
+    .timeline-item.active::before { background: var(--green-light); }
+
+    .tl-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: .4rem;
+      margin-bottom: .35rem;
+    }
+
+    .tl-role {
+      font-size: .95rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .tl-date {
+      font-family: var(--mono);
+      font-size: .72rem;
+      color: var(--text-sec);
+    }
+
+    .tl-bullets {
+      list-style: disc;
+      padding-left: 1.1rem;
+      color: var(--text-sec);
+      font-size: .84rem;
+    }
+    .tl-bullets li { margin-bottom: .25rem; }
+
+    .edu-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .edu-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem 1.25rem;
+    }
+
+    .edu-card.featured-edu {
+      border-color: var(--border-g);
+    }
+
+    .edu-tag {
+      font-family: var(--mono);
+      font-size: .68rem;
+      color: var(--green-light);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin-bottom: .3rem;
+      display: block;
+    }
+
+    .edu-card h4 {
+      font-size: .94rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: .2rem;
+    }
+
+    .edu-card p {
+      font-size: .82rem;
+      color: var(--text-sec);
+      margin: 0;
+    }
 
     /* ===========================
        PROJECTS
@@ -427,7 +557,7 @@
       position: absolute;
       top: 0; left: 0; right: 0;
       height: 2px;
-      background: linear-gradient(90deg, var(--green) 0%, transparent 80%);
+      background: linear-gradient(90deg, var(--green-light) 0%, transparent 80%);
       opacity: 0;
       transition: opacity .3s;
     }
@@ -443,8 +573,7 @@
 
     .proj-card.featured {
       border-color: var(--border-g);
-      background: rgba(158, 42, 58, 0.025);
-      grid-column: span 1;
+      background: rgba(158, 42, 58, 0.03);
     }
 
     .proj-head {
@@ -465,7 +594,7 @@
       font-size: .65rem;
       font-weight: 700;
       background: var(--green);
-      color: #030712;
+      color: #ffffff;
       padding: .2rem .55rem;
       border-radius: 20px;
       letter-spacing: .05em;
@@ -473,11 +602,11 @@
     }
 
     .proj-gh-link {
-      color: var(--text-muted);
+      color: var(--text-sec);
       font-size: .95rem;
       transition: color .2s;
     }
-    .proj-gh-link:hover { color: var(--green); }
+    .proj-gh-link:hover { color: var(--green-light); }
 
     .proj-title {
       font-size: 1rem;
@@ -505,53 +634,69 @@
       font-size: .68rem;
       padding: .18rem .55rem;
       border-radius: 20px;
-      background: rgba(158, 42, 58, 0.07);
-      color: var(--green);
-      border: 1px solid rgba(158, 42, 58, 0.18);
+      background: rgba(158, 42, 58, 0.1);
+      color: var(--green-light);
+      border: 1px solid rgba(196, 62, 82, 0.25);
     }
 
     /* ===========================
-       STACK
+       STACK & COMPETÊNCIAS
     =========================== */
     .stack-section-label {
       font-family: var(--mono);
-      font-size: .68rem;
-      color: var(--green);
+      font-size: .72rem;
+      color: var(--green-light);
       letter-spacing: .1em;
       text-transform: uppercase;
-      margin: 2rem 0 .65rem;
+      margin: 1.75rem 0 .65rem;
     }
     .stack-section-label:first-child { margin-top: 0; }
 
     .stack-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
-      gap: .6rem;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: .7rem;
     }
 
     .stack-item {
       background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: .7rem .4rem;
+      padding: .85rem .65rem;
       text-align: center;
-      font-size: .75rem;
+      font-size: .8rem;
       font-weight: 500;
-      color: var(--text-sec);
+      color: var(--text);
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: .3rem;
+      gap: .38rem;
       transition: all .2s;
       cursor: default;
     }
 
-    .stack-item i { font-size: 1.35rem; color: var(--green); }
+    .stack-item i { font-size: 1.3rem; color: var(--green-light); }
+    .stack-item span.sub { font-size: .7rem; color: var(--text-sec); font-weight: 400; }
     .stack-item:hover {
       border-color: var(--border-g);
-      color: var(--green);
       background: var(--bg-card-hover);
       transform: translateY(-2px);
+    }
+
+    .soft-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .55rem;
+      margin-top: .4rem;
+    }
+
+    .soft-pill {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: .42rem .9rem;
+      font-size: .8rem;
+      color: var(--text-sec);
     }
 
     /* ===========================
@@ -563,7 +708,7 @@
       border-radius: 20px;
       padding: 3rem 2rem;
       text-align: center;
-      max-width: 580px;
+      max-width: 640px;
       margin: 0 auto;
       position: relative;
       overflow: hidden;
@@ -574,7 +719,7 @@
       position: absolute;
       top: 0; left: 50%; transform: translateX(-50%);
       width: 200px; height: 1px;
-      background: linear-gradient(90deg, transparent, var(--green), transparent);
+      background: linear-gradient(90deg, transparent, var(--green-light), transparent);
     }
 
     .contact-box h3 {
@@ -611,8 +756,8 @@
     }
 
     .social-btn:hover {
-      border-color: var(--green);
-      color: var(--green);
+      border-color: var(--green-light);
+      color: var(--green-light);
       background: var(--green-glow);
       transform: translateY(-2px);
     }
@@ -631,7 +776,7 @@
       border-top: 1px solid var(--border);
     }
 
-    footer a { color: var(--green); }
+    footer a { color: var(--green-light); }
 
     /* ===========================
        FADE-IN ANIMATION
@@ -651,16 +796,17 @@
     =========================== */
     @media (max-width: 900px) {
       .hero-avatar-wrap { display: none; }
-      .about-grid { grid-template-columns: 1fr; }
+      .about-grid, .exp-grid { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 640px) {
       nav { padding: 0 1rem; }
+      .nav-links { gap: 1rem; }
       .nav-links li:nth-child(-n+2) { display: none; }
       .container { padding: 4rem 1rem; }
       .hero-name { font-size: 2.4rem; }
       .projects-grid { grid-template-columns: 1fr; }
-      .stack-grid { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); }
+      .stack-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
       .contact-box { padding: 2rem 1.25rem; }
     }
   </style>
@@ -672,6 +818,7 @@
     <span class="nav-logo">&lt;<span>okumoto</span> /&gt;</span>
     <ul class="nav-links">
       <li><a href="#sobre">sobre</a></li>
+      <li><a href="#experiencia">trajetória</a></li>
       <li><a href="#projetos">projetos</a></li>
       <li><a href="#stack">stack</a></li>
       <li><a href="#contato">contato</a></li>
@@ -685,7 +832,7 @@
 
         <p class="hero-greeting">
           <span class="hero-dot"></span>
-          // disponível para projetos &amp; colaborações
+          // Analista de Dados JR &bull; Ciência da Computação
         </p>
 
         <h1 class="hero-name">Thiago Okumoto</h1>
@@ -695,19 +842,20 @@
         </div>
 
         <p class="hero-desc">
-          Desenvolvedor <strong>self-taught</strong> apaixonado por <strong>automação</strong>, <strong>dados</strong> e <strong>IA</strong>.
-          Construo sistemas reais que rodam em produção — do backend ao CI/CD,
-          da planilha ao dashboard interativo.
+          Analista de Dados JR no <strong>Grupo Valebrum (O Boticário)</strong> e graduando em
+          <strong>Ciência da Computação</strong>. Crio <strong>dashboards</strong>,
+          <strong>automações de processos</strong>, integrações via APIs e soluções web com
+          <strong>agentes de IA</strong>.
         </p>
 
         <div class="hero-ctas">
           <a href="#projetos" class="btn btn-primary">
             <i class="fa-solid fa-rocket"></i> Ver projetos
           </a>
-          <a href="https://github.com/Okumotinho" target="_blank" rel="noopener" class="btn btn-ghost">
+          <a href="https://github.com/0kumoto" target="_blank" rel="noopener" class="btn btn-ghost">
             <i class="fab fa-github"></i> GitHub
           </a>
-          <a href="https://linkedin.com/in/okumoto-thiago" target="_blank" rel="noopener" class="btn btn-ghost">
+          <a href="https://www.linkedin.com/in/okumoto-thiago/" target="_blank" rel="noopener" class="btn btn-ghost">
             <i class="fab fa-linkedin"></i> LinkedIn
           </a>
         </div>
@@ -737,56 +885,129 @@
       <div class="about-grid fade-up">
         <div class="about-text">
           <p>
-            Sou um desenvolvedor <strong>self-taught</strong> que aprende construindo coisas reais.
-            Comecei por curiosidade, e hoje transformo ideias em software que funciona — com
-            Python, FastAPI, automação e análise de dados.
+            Sou <strong>Analista de Dados JR</strong> e graduando em <strong>Ciência da Computação</strong>
+            (Descomplica Faculdade Digital), com trajetória de crescimento contínuo e duas promoções
+            internas no Grupo Valebrum (O Boticário).
           </p>
           <p>
-            Minha base técnica foi forjada eliminando gargalos operacionais no mundo real.
-            Foi na prática que nasceu minha obsessão por automação: transformar tarefas manuais
-            repetitivas em rotinas eficientes em produção. Extração e tratamento de dados de ERPs,
-            conciliação de estoque, geração de relatórios analíticos e monitoramento de métricas
-            de desempenho — tudo rodando de ponta a ponta sem intervenção humana.
+            Minha atuação une visão de negócio e tecnologia para eliminar gargalos operacionais:
+            construo <strong>dashboards e relatórios analíticos</strong>, estruturo
+            <strong>planilhas automatizadas</strong>, desenho fluxos low-code/no-code com
+            <strong>APIs e Webhooks</strong> e desenvolvo scripts e interfaces web com apoio de
+            <strong>agentes de IA</strong> e engenharia de prompt.
           </p>
           <p>
-            Estou retomando a graduação em <strong>Ciência da Computação</strong>, combinando
-            a base acadêmica com a visão de quem já coloca código em produção.
-            Aprendizado contínuo não é só um clichê — é meu modo de operação.
+            Tenho perfil analítico, aprendizado rápido e foco em melhoria contínua — transformando
+            rotinas manuais em processos escaláveis e dados confiáveis para tomada de decisão.
           </p>
           <blockquote class="about-quote">
-            "O melhor código é o que resolve o problema real de alguém —
-            de preferência, de forma automática."
+            "A melhor solução é a que resolve um problema real com clareza nos dados e eficiência automática."
           </blockquote>
         </div>
 
         <div class="highlights">
           <div class="hi-card">
-            <div class="hi-icon"><i class="fa-solid fa-brain"></i></div>
+            <div class="hi-icon"><i class="fa-solid fa-chart-line"></i></div>
             <div class="hi-text">
-              <h4>Aprendizado contínuo</h4>
-              <p>Self-taught + retomando CS. Aprendo fazendo, e faço aprendendo.</p>
+              <h4>Dados &amp; Dashboards</h4>
+              <p>Indicadores, relatórios analíticos e painéis automatizados em Excel e Google Sheets.</p>
             </div>
           </div>
           <div class="hi-card">
             <div class="hi-icon"><i class="fa-solid fa-gears"></i></div>
             <div class="hi-text">
-              <h4>Automação em produção</h4>
-              <p>Sistemas que rodam todos os dias em ambiente real, não só em localhost.</p>
-            </div>
-          </div>
-          <div class="hi-card">
-            <div class="hi-icon"><i class="fa-solid fa-chart-line"></i></div>
-            <div class="hi-text">
-              <h4>Dados & Business Intelligence</h4>
-              <p>DuckDB, Pandas, Python — análise de KPIs de varejo em tempo real.</p>
+              <h4>Automação &amp; Integrações</h4>
+              <p>Fluxos low-code/no-code e conexões entre sistemas via APIs, Webhooks e JSON.</p>
             </div>
           </div>
           <div class="hi-card">
             <div class="hi-icon"><i class="fa-solid fa-robot"></i></div>
             <div class="hi-text">
-              <h4>IA aplicada</h4>
-              <p>Antigravity, Claude Code, MCPs, IA integrada ao fluxo de trabalho real.</p>
+              <h4>Agentes de IA &amp; Web</h4>
+              <p>Desenvolvimento de scripts, interfaces web e soluções com agentes de IA e prompts.</p>
             </div>
+          </div>
+          <div class="hi-card">
+            <div class="hi-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="hi-text">
+              <h4>Evolução Contínua</h4>
+              <p>2 promoções internas e graduação em Ciência da Computação (jun/2026 – dez/2031).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TRAJETÓRIA & FORMAÇÃO ===================== -->
+  <section id="experiencia">
+    <div class="container">
+      <p class="section-label">// trajetória &amp; formação</p>
+      <h2 class="section-title">Experiência &amp; Base Acadêmica</h2>
+      <div class="section-line"></div>
+
+      <div class="exp-grid fade-up">
+        <div class="exp-card">
+          <div class="exp-company-head">
+            <span class="exp-company-name">Grupo Valebrum (O Boticário)</span>
+            <span class="exp-company-period">Nov/2023 – Atual</span>
+          </div>
+
+          <div class="timeline-item active">
+            <div class="tl-head">
+              <span class="tl-role">Analista de Dados JR</span>
+              <span class="tl-date">Abr/2026 – Atual</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Desenvolvimento e manutenção de dashboards e relatórios analíticos para acompanhamento de indicadores e suporte à tomada de decisão.</li>
+              <li>Criação de automações de processos, integrações via APIs/Webhooks e fluxos low-code/no-code para ganho de produtividade.</li>
+              <li>Desenvolvimento de soluções, scripts e interfaces web utilizando agentes de IA e engenharia de prompt.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="tl-head">
+              <span class="tl-role">Analista de Logística JR</span>
+              <span class="tl-date">Ago/2025 – Mar/2026</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Estruturação de relatórios operacionais e desenvolvimento de planilhas automatizadas em Excel e Google Sheets para otimização de rotinas.</li>
+              <li>Coordenação da expedição de rotas e resolução ágil de ocorrências operacionais junto aos motoristas.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="tl-head">
+              <span class="tl-role">Assistente de Logística JR</span>
+              <span class="tl-date">Nov/2023 – Jul/2025</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Recebimento, abastecimento, separação e expedição de mercadorias, garantindo organização e controle operacional.</li>
+              <li>Faturamento e cancelamento de pedidos e notas fiscais em conformidade com os fluxos internos.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="edu-stack">
+          <div class="edu-card featured-edu">
+            <span class="edu-tag">Graduação • Jun/2026 – Dez/2031</span>
+            <h4>Bacharelado em Ciência da Computação</h4>
+            <p>Descomplica Faculdade Digital (2º semestre em jan/2027)</p>
+          </div>
+          <div class="edu-card">
+            <span class="edu-tag">Idiomas</span>
+            <h4>Inglês — Intermediário</h4>
+            <p>Leitura de documentações técnicas, prompts e materiais de tecnologia.</p>
+          </div>
+          <div class="edu-card">
+            <span class="edu-tag">Cursos Complementares</span>
+            <h4>Auxiliar Administrativo Profissionalizante</h4>
+            <p>Cebrac &bull; Concluído (Jun/2024)</p>
+          </div>
+          <div class="edu-card">
+            <span class="edu-tag">Cursos Complementares</span>
+            <h4>Informática Profissionalizante</h4>
+            <p>Cedaspy &bull; Concluído (Dez/2019)</p>
           </div>
         </div>
       </div>
@@ -812,7 +1033,7 @@
                  class="proj-gh-link" title="Acessar no RapidAPI Hub">
                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
               </a>
-              <a href="https://github.com/Okumotinho/clean-web-markdown-extractor" target="_blank" rel="noopener"
+              <a href="https://github.com/0kumoto/clean-web-markdown-extractor" target="_blank" rel="noopener"
                  class="proj-gh-link" title="Ver no GitHub">
                 <i class="fab fa-github"></i>
               </a>
@@ -820,16 +1041,14 @@
           </div>
           <h3 class="proj-title">Clean Web Markdown Extractor</h3>
           <p class="proj-desc">
-            Micro-API de alta performance para pipelines RAG e agentes de IA. Converte páginas web
-            em Markdown semântico e limpo, removendo scripts, rastreadores e anúncios, com redução
-            de até 85% no consumo de tokens LLM. Publicada no RapidAPI Hub com deploy no Render.
+            Micro-API voltada a pipelines RAG e agentes de IA. Converte páginas web em Markdown
+            semântico e limpo, removendo scripts, rastreadores e anúncios para reduzir o consumo
+            de tokens LLM. Publicada no RapidAPI Hub.
           </p>
           <div class="proj-tags">
-            <span class="tag">FastAPI</span>
-            <span class="tag">Python 3.10+</span>
-            <span class="tag">LLM / RAG</span>
-            <span class="tag">Docker</span>
-            <span class="tag">Pytest</span>
+            <span class="tag">Agentes de IA / RAG</span>
+            <span class="tag">Python</span>
+            <span class="tag">REST API</span>
             <span class="tag">RapidAPI</span>
           </div>
         </div>
@@ -843,7 +1062,7 @@
                  class="proj-gh-link" title="Acessar no RapidAPI Hub">
                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
               </a>
-              <a href="https://github.com/Okumotinho/disposable-email-fraud-detector" target="_blank" rel="noopener"
+              <a href="https://github.com/0kumoto/disposable-email-fraud-detector" target="_blank" rel="noopener"
                  class="proj-gh-link" title="Ver no GitHub">
                 <i class="fab fa-github"></i>
               </a>
@@ -852,14 +1071,13 @@
           <h3 class="proj-title">Disposable Email &amp; Fraud Detector</h3>
           <p class="proj-desc">
             API em tempo real para prevenção de fraudes em cadastros SaaS e checkouts.
-            Detecção O(1) em memória de mais de 8.700 provedores de e-mail descartáveis,
-            validação estrita de sintaxe RFC 5322 e verificação dinâmica de registros DNS/MX.
+            Detecção O(1) em memória de mais de 8.700 provedores descartáveis, validação de
+            sintaxe RFC 5322 e checagem de registros DNS/MX.
           </p>
           <div class="proj-tags">
-            <span class="tag">FastAPI</span>
-            <span class="tag">Python 3.10+</span>
-            <span class="tag">Anti-Fraud</span>
-            <span class="tag">DNS / MX</span>
+            <span class="tag">Python</span>
+            <span class="tag">REST API</span>
+            <span class="tag">JSON</span>
             <span class="tag">RapidAPI</span>
           </div>
         </div>
@@ -873,7 +1091,7 @@
                  class="proj-gh-link" title="Acessar no RapidAPI Hub">
                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
               </a>
-              <a href="https://github.com/Okumotinho/brazilian-cnpj-enricher" target="_blank" rel="noopener"
+              <a href="https://github.com/0kumoto/brazilian-cnpj-enricher" target="_blank" rel="noopener"
                  class="proj-gh-link" title="Ver no GitHub">
                 <i class="fab fa-github"></i>
               </a>
@@ -881,14 +1099,13 @@
           </div>
           <h3 class="proj-title">Brazilian CNPJ Data Enricher</h3>
           <p class="proj-desc">
-            API de alta disponibilidade para enriquecimento e validação cadastral de empresas
-            em tempo real. Sanitização automática de formatos, checagem direta em bases públicas
-            e payload JSON otimizado para integração em fluxos KYC, CRMs e onboarding B2B.
+            API para enriquecimento e validação cadastral de empresas em tempo real.
+            Sanitização automática de formatos, consulta em bases públicas e payload JSON
+            pronto para integrações com fluxos de automação e CRMs.
           </p>
           <div class="proj-tags">
-            <span class="tag">FastAPI</span>
-            <span class="tag">Python 3.10+</span>
-            <span class="tag">KYC &amp; Dados</span>
+            <span class="tag">Python</span>
+            <span class="tag">Dados &amp; KYC</span>
             <span class="tag">REST API</span>
             <span class="tag">RapidAPI</span>
           </div>
@@ -901,51 +1118,40 @@
   <!-- ===================== STACK ===================== -->
   <section id="stack">
     <div class="container">
-      <p class="section-label">// tecnologias</p>
-      <h2 class="section-title">Stack & Ferramentas</h2>
+      <p class="section-label">// competências</p>
+      <h2 class="section-title">Stack, Hard &amp; Soft Skills</h2>
       <div class="section-line"></div>
 
       <div class="fade-up">
 
-        <p class="stack-section-label">🐍 Backend & APIs</p>
+        <p class="stack-section-label">🤖 IA &amp; Automação</p>
         <div class="stack-grid">
-          <div class="stack-item"><i class="fab fa-python"></i>Python</div>
-          <div class="stack-item"><i class="fa-solid fa-bolt"></i>FastAPI</div>
-          <div class="stack-item"><i class="fa-solid fa-database"></i>PostgreSQL</div>
-          <div class="stack-item"><i class="fa-solid fa-layer-group"></i>SQLAlchemy</div>
-          <div class="stack-item"><i class="fa-solid fa-arrows-rotate"></i>Alembic</div>
-          <div class="stack-item"><i class="fa-solid fa-plug"></i>asyncpg</div>
-          <div class="stack-item"><i class="fa-solid fa-shield-halved"></i>SlowAPI</div>
+          <div class="stack-item"><i class="fa-solid fa-robot"></i>Agentes de IA<span class="sub">Engenharia de Prompt</span></div>
+          <div class="stack-item"><i class="fa-solid fa-diagram-project"></i>Fluxos Low-Code<span class="sub">Automação de Processos</span></div>
+          <div class="stack-item"><i class="fa-solid fa-plug"></i>APIs &amp; Webhooks<span class="sub">Integrações e JSON</span></div>
         </div>
 
-        <p class="stack-section-label">⚙️ DevOps & Qualidade</p>
+        <p class="stack-section-label">📊 Dados &amp; Planilhas</p>
         <div class="stack-grid">
-          <div class="stack-item"><i class="fab fa-docker"></i>Docker</div>
-          <div class="stack-item"><i class="fab fa-github"></i>GH Actions</div>
-          <div class="stack-item"><i class="fa-solid fa-vial"></i>pytest</div>
-          <div class="stack-item"><i class="fa-solid fa-gauge-high"></i>Locust</div>
-          <div class="stack-item"><i class="fab fa-git-alt"></i>Git</div>
-          <div class="stack-item"><i class="fa-solid fa-masks-theater"></i>Playwright</div>
+          <div class="stack-item"><i class="fa-solid fa-file-excel"></i>Excel<span class="sub">Dashboards &amp; Tabela Dinâmica</span></div>
+          <div class="stack-item"><i class="fa-solid fa-table"></i>Google Sheets<span class="sub">Painéis &amp; Automações</span></div>
+          <div class="stack-item"><i class="fa-solid fa-chart-pie"></i>Relatórios &amp; KPIs<span class="sub">Análise Operacional</span></div>
         </div>
 
-        <p class="stack-section-label">🌐 Frontend & Visualização</p>
+        <p class="stack-section-label">💻 Desenvolvimento &amp; Versionamento</p>
         <div class="stack-grid">
-          <div class="stack-item"><i class="fab fa-react"></i>React 19</div>
-          <div class="stack-item"><i class="fa-solid fa-code"></i>TypeScript</div>
-          <div class="stack-item"><i class="fa-solid fa-bolt"></i>Vite</div>
-          <div class="stack-item"><i class="fab fa-html5"></i>HTML5</div>
-          <div class="stack-item"><i class="fab fa-js"></i>JavaScript</div>
-          <div class="stack-item"><i class="fa-solid fa-chart-bar"></i>Chart.js</div>
+          <div class="stack-item"><i class="fa-solid fa-code"></i>Web &amp; Scripts com IA<span class="sub">HTML, CSS, JS/TS</span></div>
+          <div class="stack-item"><i class="fab fa-python"></i>Python<span class="sub">Básico</span></div>
+          <div class="stack-item"><i class="fab fa-git-alt"></i>Git &amp; GitHub<span class="sub">Versionamento</span></div>
         </div>
 
-        <p class="stack-section-label">📊 Dados & Integrações</p>
-        <div class="stack-grid">
-          <div class="stack-item"><i class="fa-solid fa-table"></i>Pandas</div>
-          <div class="stack-item"><i class="fa-solid fa-feather"></i>DuckDB</div>
-          <div class="stack-item"><i class="fa-solid fa-file-excel"></i>openpyxl</div>
-          <div class="stack-item"><i class="fa-solid fa-robot"></i>Antigravity</div>
-          <div class="stack-item"><i class="fa-solid fa-terminal"></i>Claude Code</div>
-          <div class="stack-item"><i class="fa-solid fa-network-wired"></i>MCP</div>
+        <p class="stack-section-label">💡 Soft Skills</p>
+        <div class="soft-pills">
+          <span class="soft-pill">Pensamento analítico e melhoria contínua</span>
+          <span class="soft-pill">Resolução de problemas complexos</span>
+          <span class="soft-pill">Aprendizado rápido e adaptabilidade</span>
+          <span class="soft-pill">Comunicação clara entre áreas técnicas e de negócio</span>
+          <span class="soft-pill">Autonomia, proatividade e organização</span>
         </div>
 
       </div>
@@ -962,18 +1168,18 @@
       <div class="contact-box fade-up">
         <h3>Entre em contato 👋</h3>
         <p>
-          Aberto a projetos, colaborações, ou só uma boa troca sobre
-          automação, dados e tecnologia.
+          Campo Grande – MS &bull; Aberto a oportunidades e conexões em
+          Análise de Dados, Automação e Desenvolvimento com Agentes de IA.
         </p>
         <div class="social-links">
-          <a href="https://github.com/Okumotinho" target="_blank" rel="noopener" class="social-btn">
-            <i class="fab fa-github"></i> GitHub
+          <a href="https://github.com/0kumoto" target="_blank" rel="noopener" class="social-btn">
+            <i class="fab fa-github"></i> GitHub (0kumoto)
           </a>
-          <a href="https://linkedin.com/in/okumoto-thiago" target="_blank" rel="noopener" class="social-btn">
+          <a href="https://www.linkedin.com/in/okumoto-thiago/" target="_blank" rel="noopener" class="social-btn">
             <i class="fab fa-linkedin"></i> LinkedIn
           </a>
-          <a href="mailto:okumoto.alt@gmail.com" class="social-btn">
-            <i class="fa-solid fa-envelope"></i> okumoto.alt@gmail.com
+          <a href="mailto:okumotothiago@gmail.com" class="social-btn">
+            <i class="fa-solid fa-envelope"></i> okumotothiago@gmail.com
           </a>
         </div>
       </div>
@@ -983,8 +1189,8 @@
   <!-- ===================== FOOTER ===================== -->
   <footer>
     <p>
-      feito com <span style="color: var(--green)">&#10084;</span> + &#9749; por
-      <a href="https://github.com/Okumotinho">Thiago Okumoto</a> &mdash; 2026
+      feito com <span style="color: var(--green-light)">&#10084;</span> + &#9749; por
+      <a href="https://github.com/0kumoto" target="_blank" rel="noopener">Thiago Okumoto</a> &mdash; 2026
     </p>
   </footer>
 
@@ -992,10 +1198,10 @@
   <script>
     /* ---- TYPING ANIMATION ---- */
     const phrases = [
-      'Python Developer',
-      'Automação & Dados',
-      'Builder de Sistemas Reais',
-      'IA Enthusiast',
+      'Analista de Dados JR',
+      'Automação de Processos',
+      'Desenvolvimento com Agentes de IA',
+      'Dashboards & Relatórios',
     ];
 
     let pIdx = 0, cIdx = 0, deleting = false;
@@ -1024,11 +1230,10 @@
 
     /* ---- FADE-UP ON SCROLL ---- */
     const io = new IntersectionObserver(entries => {
-      entries.forEach((entry, i) => {
+      entries.forEach(entry => {
         if (entry.isIntersecting) {
           entry.target.classList.add('visible');
 
-          // Stagger children
           const children = entry.target.querySelectorAll(
             '.proj-card, .hi-card, .stack-item'
           );
@@ -1057,12 +1262,12 @@
         if (entry.isIntersecting) {
           navLinks.forEach(a => {
             a.style.color = a.getAttribute('href') === `#${entry.target.id}`
-              ? 'var(--green)'
+              ? 'var(--green-light)'
               : '';
           });
         }
       });
-    }, { threshold: 0.4 });
+    }, { threshold: 0.35 });
 
     sections.forEach(s => navObserver.observe(s));
   </script>
